@@ -1,0 +1,5 @@
+fresco-early-job-failure-prediction-challenge/
+*_agg.csv
+__pycache__/
+*.log
+.DS_Store
